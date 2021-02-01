@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "187438228109",
+    "firebase_url": "https://governance-da1f4.firebaseio.com",
+    "project_id": "governance-da1f4",
+    "storage_bucket": "governance-da1f4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187438228109:android:4bc18cfe002ef13bb3b8c4",
+        "android_client_info": {
+          "package_name": "com.avinash.governance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "187438228109-1f1m5kbogcpdhad1i2f5bm0ovm864iql.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avinash.governance",
+            "certificate_hash": "9caeda6d19b462d06e48e5aa2d64584d878e5d65"
+          }
+        },
+        {
+          "client_id": "187438228109-093jlort506h6r8m4fkf2ht260hdbgfd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsxjrCbd5DUlnf4G9Vh-hyJC15US1PcYY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "187438228109-093jlort506h6r8m4fkf2ht260hdbgfd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

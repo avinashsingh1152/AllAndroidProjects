@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "202721593361",
+    "firebase_url": "https://fir-connection-e8931.firebaseio.com",
+    "project_id": "fir-connection-e8931",
+    "storage_bucket": "fir-connection-e8931.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202721593361:android:ae839668ba63cb6f0549b0",
+        "android_client_info": {
+          "package_name": "com.avinash.firebaseconnection"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "202721593361-trvr4cinoc9vpj2mh6qqnt8kp8ct1r8k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.avinash.firebaseconnection",
+            "certificate_hash": "9caeda6d19b462d06e48e5aa2d64584d878e5d65"
+          }
+        },
+        {
+          "client_id": "202721593361-v9t2ukvd6m6hk7d0l9qb577kemrr7jk4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjKgzADkGiVRyDhHmD-TnaHnGLJR71Tak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "202721593361-v9t2ukvd6m6hk7d0l9qb577kemrr7jk4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

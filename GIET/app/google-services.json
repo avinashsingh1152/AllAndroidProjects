@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "863431659175",
+    "firebase_url": "https://gietuniversity.firebaseio.com",
+    "project_id": "gietuniversity",
+    "storage_bucket": "gietuniversity.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863431659175:android:b2b8485b2d220b30",
+        "android_client_info": {
+          "package_name": "com.example.giet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "863431659175-hpirjulpindqajpehb3c3qhqst5osjdg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.giet",
+            "certificate_hash": "f5e88405c167ba846036f0e857ac2052f5ff4214"
+          }
+        },
+        {
+          "client_id": "863431659175-e4l2lta1prvfib7corhveq0r4mkqj7n5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvnOFqoothlciVtexi-O_BUFlsGFS0WO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "863431659175-e4l2lta1prvfib7corhveq0r4mkqj7n5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

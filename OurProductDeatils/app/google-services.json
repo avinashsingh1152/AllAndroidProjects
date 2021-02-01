@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "368042466134",
+    "firebase_url": "https://prodect-details.firebaseio.com",
+    "project_id": "prodect-details",
+    "storage_bucket": "prodect-details.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368042466134:android:cf848a1661a1638a3814f7",
+        "android_client_info": {
+          "package_name": "asas.as.as.ad"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQq_X76TgvSlxwCZBsGPtucznEPn7BQzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368042466134:android:c87c3c6c565eedb83814f7",
+        "android_client_info": {
+          "package_name": "avin.avinash.productdetails"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368042466134-3sth7666hbqmadtdsvi8rnm120n29kbv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "avin.avinash.productdetails",
+            "certificate_hash": "9caeda6d19b462d06e48e5aa2d64584d878e5d65"
+          }
+        },
+        {
+          "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQq_X76TgvSlxwCZBsGPtucznEPn7BQzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368042466134:android:5eee2e379ad4962e3814f7",
+        "android_client_info": {
+          "package_name": "avin.avinashsingh.ourproductdeatils"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQq_X76TgvSlxwCZBsGPtucznEPn7BQzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

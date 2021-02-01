@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+    <!-- Good Governance   -->
+    <color name="govcolorPrimary">#F74404</color>
+    <color name="govcolorPrimaryDark">#0A0A0A</color>
+    <color name="govcolorAccent">#2D9422</color>
+    <color name="firstcol">#FF5722</color>
+    <color name="middle">#FFFF</color>
+    <color name="lastcol">#4CAF50</color>
+    <color name="circ">#0F2EDD</color>
+    <color name="alert">#D5060D</color>
+</resources>
+

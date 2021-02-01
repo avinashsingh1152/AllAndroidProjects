@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">firebaseconnection</string>
+    <array name="spingen">
+        <item>ice</item>
+        <item>Water</item>
+        <item>Wind</item>
+        <item>Fire</item>
+    </array>
+</resources>

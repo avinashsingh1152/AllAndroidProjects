@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#000000</color>
+    <color name="Bookmarks">#F37977</color>
+    <color name="History">#389EC5</color>
+    <color name="Pages">#EFE47E</color>
+    <color name="Downloads">#17BD04</color>
+    <color name="Setting">#96949A</color>
+</resources>

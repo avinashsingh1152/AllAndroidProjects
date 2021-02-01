@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Doctor\'sapp</string>
+    <string name="title_activity_main_fragments">MainActivityFragments</string>
+    <string name="action_settings">Settings</string>
+    <string name="title_activity_patient_details">PatientDetails</string>
+    <string name="title_activity_patient_edit_details">PatientEditDetails</string>
+    <string name="title_activity_communicate">CommunicateActivity</string>
+    <string name="title_activity_patient_get_details">PatientGetDetails</string>
+</resources>

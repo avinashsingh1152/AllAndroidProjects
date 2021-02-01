@@ -1,0 +1,2 @@
+include ':app',':carbon'
+rootProject.name='Class Bunk'

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "368042466134",
+    "firebase_url": "https://prodect-details.firebaseio.com",
+    "project_id": "prodect-details",
+    "storage_bucket": "prodect-details.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368042466134:android:608e5b07b7da8d513814f7",
+        "android_client_info": {
+          "package_name": "avin.avinash.productdetails"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQq_X76TgvSlxwCZBsGPtucznEPn7BQzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368042466134-pr8mv7qna82n68ln39obl83qdjojn3du.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

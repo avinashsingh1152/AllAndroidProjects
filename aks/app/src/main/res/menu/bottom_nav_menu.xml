@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/Bookmarks"
+        android:enabled="true"
+        android:icon="@drawable/ic_bookmark_black_24dp"
+        android:title="Bookmarks"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/History"
+        android:enabled="true"
+        android:icon="@drawable/ic_history_black_24dp"
+        android:title="History"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/Pages"
+        android:checkable="false"
+        android:checked="true"
+        android:enabled="true"
+        android:icon="@drawable/pages_24dp"
+        android:title="Pages"
+        android:visible="true"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/Downloads"
+        android:enabled="true"
+        android:icon="@drawable/ic_file_download_black_24dp"
+        android:title="Downloads"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/Setting"
+        android:enabled="true"
+        android:icon="@drawable/ic_settings_black_24dp"
+        android:title="Setting"
+        app:showAsAction="ifRoom" />
+</menu>

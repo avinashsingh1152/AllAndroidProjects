@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "996452078378",
+    "firebase_url": "https://knowclassbunk-48992.firebaseio.com",
+    "project_id": "knowclassbunk-48992",
+    "storage_bucket": "knowclassbunk-48992.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996452078378:android:b55b436abe43c252",
+        "android_client_info": {
+          "package_name": "com.example.knowclassbunk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "996452078378-onordct0qtob4den5rfdpgfh0v4q9hpt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.knowclassbunk",
+            "certificate_hash": "f5e88405c167ba846036f0e857ac2052f5ff4214"
+          }
+        },
+        {
+          "client_id": "996452078378-a4f02fde6sb6lv4hn4bdnrvkbt9s6vbf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZZTozidftZH5CFMe0F-v3-XVXBABx9B8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "996452078378-a4f02fde6sb6lv4hn4bdnrvkbt9s6vbf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
